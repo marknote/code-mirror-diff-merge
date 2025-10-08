@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 4px 4px 2em;
+    font-family: "Open Sans", sans-serif;
+    padding: 0;
+}
+
+button {
+    border-radius: 4px;
+    padding: 2px 6px 2px 6px;
+}
+
+.cm-editor {
+    box-sizing: border-box;
+    resize: both;
+    border: 1px solid #aaa;
+    padding: 1px;
+    min-height: 20em;
+    position: fixed !important;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.cm-editor,
+.cm-editor * {
+    font-family: "Source Code Pro", monospace;
+    font-size: 0.8rem;
+}
+
+.CodeMirror-matchingbracket {
+    color: orange !important;
+    font-weight: bold;
+    background-color: lightgray;
+    ;
+}
+
+#output {
+    font-family: "Source Code Pro", monospace;
+    padding: 0.5em;
+    padding-bottom: 1em;
+    color: white;
+    background-color: #120754;
+    font-size: small;
+    overflow-y: scroll;
+    min-height: 10em;
+    border-style: inset;
+    border-width: 1px;
+    border-radius: 5px;
+    border-color: lightblue;
+    resize: both;
+}
+
+.page-source {
+    border-style: solid;
+    border-width: 1px;
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.cm-git-conflict-header {
+    background-color: #ffcccc;
+    color: #cc0000;
+    font-weight: bold;
+}
+
+.cm-git-conflict-separator {
+    background-color: #ffaa00;
+    color: #804000;
+    font-weight: bold;
+}
+
+.cm-git-conflict-footer {
+    background-color: #ccffcc;
+    color: #008000;
+    font-weight: bold;
+}
+
+.cm-git-conflict-our {
+    background-color: #ffe6e6;
+}
+
+.cm-git-conflict-their {
+    background-color: #e6ffe6;
+}
+
+#buttons {
+    position: fixed;
+    bottom: 4px;
+    left: 4px;
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+button[name="accept"] {
+    display: none;
+}

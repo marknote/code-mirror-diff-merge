@@ -1,0 +1,25 @@
+{
+  "name": "code-mirror-diff-merge",
+  "version": "1.0.0",
+  "description": "A simple tool to show git diff and support conflicts merge with codemirror",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "rolldown -c"
+  },
+  "keywords": [
+    "git",
+    "diff",
+    "merge",
+    "conflicts"
+  ],
+  "author": "marknote",
+  "license": "ISC",
+  "dependencies": {
+    "@codemirror/merge": "^6.11.0",
+    "codemirror": "^6.0.2",
+    "codemirror-merge-alpinex": "github:marknote/codemirror-merge"
+  },
+  "devDependencies": {
+    "rolldown": "^1.0.0-beta.41"
+  }
+}
